@@ -1,4 +1,5 @@
 Welcome to the wiki for Pancake Clicker.
 
-Our program, Pancake Clicker, is a small game which allows users to collect points by clicking on a pancake.
-Users may register account to record their high score to a database, where they can be compared with all other players of the game. 
+We have created a website containing a small game called Pancake Clicker.  This game is played by clicking on a "pancake" to earn points.  
+
+Users may register account to play the game and record their high score to a database.  Users' top scores are displayed in the "Top Score" page.
