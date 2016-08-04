@@ -1,4 +1,4 @@
-To deploy this project, please install meteor and clone this repository.  Using the command line, navigate to the project directory and enter: meteor deploy url. For example, meteor deploy PancakeClicker.meteor.com
+To deploy this project, please install meteor and clone this repository.  Using the command line, navigate to the project directory and enter: "meteor deploy url". For example, meteor deploy PancakeClicker.meteor.com
 
 This will create the website at PancakeClicker.meteor.com where users will be able to play the game and compete for high scores.  To play the game, users must first register for an account and sign in.  This will also give them access to their user profile displaying their username, email, and current top score.  The "Play Game" tab in the navigation bar will navigate the user to the Pancake Clicker game.
 
